@@ -1,116 +1,141 @@
+html[data-fpn-night]:root,
+html[data-fpn-night] body { background-color:#0c0e12!important;color:#eceff5!important }
+html[data-fpn-night] body .navbar-default,
+html[data-fpn-night] body .dropdown-menu,
+html[data-fpn-night] body .modal-content,
+html[data-fpn-night] body .panel,
+html[data-fpn-night] body .popover,
+html[data-fpn-night] body .chat-form { background-color:#12151b!important;border-color:#292f39!important }
+html[data-fpn-night] body .form-control,
+html[data-fpn-night] body select,
+html[data-fpn-night] body option { background-color:#191d25!important;color:#f0f3fa!important;border-color:#394150!important }
+html[data-fpn-night] body .form-control:focus { border-color:#79b4ff!important }
+html[data-fpn-night] body .btn-primary { color:white!important;background-color:#245eac!important;border-color:#3677ce!important }
+html[data-fpn-night] body .btn-gray,
+html[data-fpn-night] body .btn-default { color:#eef2fa!important;background-color:#212630!important;border-color:#394150!important }
+html[data-fpn-night] body .btn-default.active { background-color:#303b50!important }
+html[data-fpn-night] body a,
+html[data-fpn-night] body .navbar-default .navbar-nav>li>a,
+html[data-fpn-night] body .btn-link { color:#86baff }
+html[data-fpn-night] body .game-title a,
+html[data-fpn-night] a.tc-item,
+html[data-fpn-night] body .user-link-name,
+html[data-fpn-night] body .media-user-name a,
+html[data-fpn-night] body .tc-desc-text a,
+html[data-fpn-night] body .list-inline>.active a,
+html[data-fpn-night] body .navbar-nav .dropdown-menu a,
+html[data-fpn-night] body .dropdown-menu>li>a,
+html[data-fpn-night] body .nav-abc .active a,
+html[data-fpn-night] body .popover h5,
+html[data-fpn-night] body .order-secrets-box,
+html[data-fpn-night] body .order-secrets-box h5,
+html[data-fpn-night] body .nav-similar-games__link,
+html[data-fpn-night] body .nav-tabs>li.active>a,
+html[data-fpn-night] body .nav-pills>li.active>a { color:#e0e5ee!important }
+html[data-fpn-night] body .block-info,
+html[data-fpn-night] body .block-info p,
+html[data-fpn-night] body .checkbox-switch span,
+html[data-fpn-night] body .checkbox label,
+html[data-fpn-night] body .filter-form__field label,
+html[data-fpn-night] body .text-light,
+html[data-fpn-night] body .form-group>label,
+html[data-fpn-night] body .text-muted,
+html[data-fpn-night] body small.help-block,
+html[data-fpn-night] body .help-block,
+html[data-fpn-night] body .chat-message-list-date,
+html[data-fpn-night] body .contact-item .contact-item-message,
+html[data-fpn-night] body .tc-date,
+html[data-fpn-night] body .tc-title,
+html[data-fpn-night] body .promo-game-list-title { color:#aab3c2!important }
+html[data-fpn-night] body .content-with-cd-wide,
+html[data-fpn-night] body .chat,
+html[data-fpn-night] body .chat-contacts,
+html[data-fpn-night] body .chat-detail,
+html[data-fpn-night] body .chat-message-list-date .inside,
+html[data-fpn-night] body .offer,
+html[data-fpn-night] body .payment-card,
+html[data-fpn-night] body .navbar-collapse,
+html[data-fpn-night] body .thumbnail,
+html[data-fpn-night] body .list-group-item,
+html[data-fpn-night] body .pagination>li>a,
+html[data-fpn-night] body .pagination>li>span,
+html[data-fpn-night] body .pager li>a,
+html[data-fpn-night] body .form-control-box,
+html[data-fpn-night] body .table .table,
+html[data-fpn-night] body .order-secrets-box,
+html[data-fpn-night] body .nav-tabs>li.active>a,
+html[data-fpn-night] body .wrapper-footer,
+html[data-fpn-night] body .bg-light-color,
+html[data-fpn-night] body .attachments-new { background-color:#14171d!important;border-color:#2b3039!important }
+html[data-fpn-night] body.bg-light-color,
+html[data-fpn-night] body.bg-light-color #header { background-color:#08090b!important }
+html[data-fpn-night] body .contact-item:hover,
+html[data-fpn-night] body .contact-item.active,
+html[data-fpn-night] body .table-hover>tbody>tr:hover,
+html[data-fpn-night] body .list-group-item:hover,
+html[data-fpn-night] body .dropdown-menu>li>a:hover,
+html[data-fpn-night] body .dropdown-menu>.active>a,
+html[data-fpn-night] body .nav>li>a:hover,
+html[data-fpn-night] body .nav>li>a:focus,
+html[data-fpn-night] body .navbar-default .navbar-nav>.open>a,
+html[data-fpn-night] body .nav-similar-games__circle,
+html[data-fpn-night] body .panel-footer,
+html[data-fpn-night] body .panel-default>.panel-heading,
+html[data-fpn-night] body .well,
+html[data-fpn-night] body .popover-title,
+html[data-fpn-night] body .input-group-addon,
+html[data-fpn-night] body .review-item-answer,
+html[data-fpn-night] body .chat-promo,
+html[data-fpn-night] body .counter-list .counter-item,
+html[data-fpn-night] body pre,
+html[data-fpn-night] body .breadcrumb,
+html[data-fpn-night] body .nav-pills>li>a,
+html[data-fpn-night] body .cd .spacer,
+html[data-fpn-night] body .table-striped>tbody>tr:nth-child(odd) { background-color:#202630!important;color:#e0e5ee!important;border-color:#2b3039!important }
+html[data-fpn-night] body .tc-item,
+html[data-fpn-night] body .tc-header,
+html[data-fpn-night] body .tc,
+html[data-fpn-night] body .nav-tabs,
+html[data-fpn-night] body .modal-header,
+html[data-fpn-night] body .modal-footer,
+html[data-fpn-night] body .chat-header,
+html[data-fpn-night] body .contact-item,
+html[data-fpn-night] body .table td,
+html[data-fpn-night] body .table th,
+html[data-fpn-night] body hr,
+html[data-fpn-night] body .divider,
+html[data-fpn-night] body .panel-heading,
+html[data-fpn-night] body .review-item,
+html[data-fpn-night] body .page-header { border-color:#2b3039!important }
+html[data-fpn-night] body .alert-info,
+html[data-fpn-night] body .tc-item.info,
+html[data-fpn-night] body .tc-item.active,
+html[data-fpn-night] body .nav-pills>li.active>a,
+html[data-fpn-night] body .nav-similar-games__item-active .nav-similar-games__circle { background-color:#192d48!important;color:#e5f1ff!important }
+html[data-fpn-night] body .alert-success,
+html[data-fpn-night] body .tc-item.success { background-color:#183624!important;color:#cbffdc!important }
+html[data-fpn-night] body .alert-danger,
+html[data-fpn-night] body .tc-item.danger { background-color:#41212b!important;color:#ffdce3!important }
+html[data-fpn-night] body .alert-warning,
+html[data-fpn-night] body .tc-item.warning,
+html[data-fpn-night] body .tc-item.transaction-status-waiting { background-color:#382e18!important;color:#ffe8b1!important }
+html[data-fpn-night] body .form-control::placeholder { color:#acb6c4 }
+html[data-fpn-night] body .close { color:#fff;text-shadow:none }
+html[data-fpn-night] body .chat-message-list-date:before { background:#2b3039 }
+html[data-fpn-night] body .navbar-brand img.logo-color { background:#edf1f8;border-radius:4px;box-shadow:0 0 0 4px #edf1f8 }
+html[data-fpn-night] body .tc .tc-item>div,
+html[data-fpn-night] body .tc .tc-header>div,
+html[data-fpn-night] body .tc .tc-item { border-color:#292e37!important }
+html[data-fpn-night] body .tc .tc-header>div { color:#a7b2c3 }
+html[data-fpn-night] body .tc.table-hover .tc-item:hover { background-color:#1c2330!important }
+html[data-fpn-night] body .tc-item .tc-desc-text { color:#d2d9e4 }
+html[data-fpn-night] body .tc-item .tc-price { color:#f0f4fc;font-variant-numeric:tabular-nums }
+html[data-fpn-night] body .tc-item .tc-amount { color:#b6c1d0;font-variant-numeric:tabular-nums }
+html[data-fpn-night] body .tc-item .media-user-reviews,
+html[data-fpn-night] body .tc-item .media-user-info { color:#a4b0c1 }
+html[data-fpn-night] body .media-user.style-circle .avatar-photo:after { border-color:#14171d!important;background-color:#758295 }
+html[data-fpn-night] body .media-user.style-circle.online .avatar-photo:after { background-color:#64d595 }
+html[data-fpn-night] body .tc-item:hover .media-user.style-circle .avatar-photo:after { border-color:#1c2330!important }
+html[data-fpn-night] body .checkbox-switch input:not(:checked)+i { background-color:#40495a }
+html[data-fpn-night] body .checkbox-switch input:not(:checked)+i:before { background-color:#bcc7d7 }
 
- html:root,html body {background-color:#08090b!important;color:#eceff5!important}
- body .navbar-default,body .dropdown-menu,body .modal-content,body .panel,body .popover,body .chat-form {background-color:#12151b!important;border-color:#292f39!important}
- body .form-control,body select,body option {background-color:#191d25!important;color:#f0f3fa!important;border-color:#394150!important}
- body .form-control:focus {border-color:#79b4ff!important}
- body .btn-primary {color:white!important;background-color:#245eac!important;border-color:#3677ce!important}
- body .btn-gray,body .btn-default {color:#eef2fa!important;background-color:#212630!important;border-color:#394150!important}
- body .btn-default.active {background-color:#303b50!important}
- body a,body .navbar-default .navbar-nav>li>a,body .btn-link {color:#86baff}
- body .game-title a,
-a.tc-item,
-body .user-link-name,
-body .media-user-name a,
-body .tc-desc-text a,
-body .list-inline>.active a,
-body .navbar-nav .dropdown-menu a,
-body .dropdown-menu>li>a,
-body .nav-abc .active a,
-body .popover h5,
-body .order-secrets-box,
-body .order-secrets-box h5,
-body .nav-similar-games__link,
-body .nav-tabs>li.active>a,
-body .nav-pills>li.active>a{color:#edf0f7!important}
- body .block-info,
-body .block-info p,
-body .checkbox-switch span,
-body .checkbox label,
-body .filter-form__field label,
-body .text-light,
-body .form-group>label,
-body .text-muted,
-body small.help-block,
-body .help-block,
-body .chat-message-list-date,
-body .contact-item .contact-item-message,
-body .tc-date,
-body .tc-title,
-body .promo-game-list-title{color:#aab3c2!important}
- body .content-with-cd-wide,
-body .chat,
-body .chat-contacts,
-body .chat-detail,
-body .chat-message-list-date .inside,
-body .offer,
-body .payment-card,
-body .navbar-collapse,
-body .thumbnail,
-body .list-group-item,
-body .pagination>li>a,
-body .pagination>li>span,
-body .pager li>a,
-body .form-control-box,
-body .table .table,
-body .order-secrets-box,
-body .nav-tabs>li.active>a,
-body .wrapper-footer,
-body .bg-light-color,
-body .attachments-new{background-color:#101217!important;border-color:#323844!important}
- body.bg-light-color,body.bg-light-color #header{background-color:#08090b!important}
- body .contact-item:hover,
-body .contact-item.active,
-body .table-hover>tbody>tr:hover,
-body .list-group-item:hover,
-body .dropdown-menu>li>a:hover,
-body .dropdown-menu>.active>a,
-body .nav>li>a:hover,
-body .nav>li>a:focus,
-body .navbar-default .navbar-nav>.open>a,
-body .nav-similar-games__circle,
-body .panel-footer,
-body .panel-default>.panel-heading,
-body .well,
-body .popover-title,
-body .input-group-addon,
-body .review-item-answer,
-body .chat-promo,
-body .counter-list .counter-item,
-body pre,
-body .breadcrumb,
-body .nav-pills>li>a,
-body .cd .spacer,
-body .table-striped>tbody>tr:nth-child(odd){background-color:#202630!important;color:#edf0f7!important;border-color:#323844!important}
- body .tc-item,
-body .tc-header,
-body .tc,
-body .nav-tabs,
-body .modal-header,
-body .modal-footer,
-body .chat-header,
-body .contact-item,
-body .table td,
-body .table th,
-body hr,
-body .divider,
-body .panel-heading,
-body .review-item,
-body .page-header{border-color:#323844!important}
- body .alert-info,
-body .tc-item.info,
-body .tc-item.active,
-body .nav-pills>li.active>a,
-body .nav-similar-games__item-active .nav-similar-games__circle{background-color:#192d48!important;color:#e5f1ff!important}
- body .alert-success,
-body .tc-item.success{background-color:#183624!important;color:#cbffdc!important}
- body .alert-danger,
-body .tc-item.danger{background-color:#41212b!important;color:#ffdce3!important}
- body .alert-warning,
-body .tc-item.warning,
-body .tc-item.transaction-status-waiting{background-color:#382e18!important;color:#ffe8b1!important}
- body .form-control::placeholder{color:#acb6c4}
- body .close{color:#fff;text-shadow:none}
- body .chat-message-list-date:before{background:#323844}
-
-body .navbar-brand img.logo-color{background:#edf1f8;border-radius:4px;box-shadow:0 0 0 4px #edf1f8}
-body .tc.table-hover .tc-item:hover{background-color:#202630!important}
