@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "FunPay Night Lite",
+  "description": "Тёмная тема для FunPay без скриптов. После включения или отключения обновите вкладки FunPay.",
+  "version": "1.2.0",
+  "icons": {
+    "128": "moon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://funpay.com/*"
+      ],
+      "css": [
+        "night.css"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
