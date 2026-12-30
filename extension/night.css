@@ -1,0 +1,116 @@
+
+ html:root,html body {background-color:#08090b!important;color:#eceff5!important}
+ body .navbar-default,body .dropdown-menu,body .modal-content,body .panel,body .popover,body .chat-form {background-color:#12151b!important;border-color:#292f39!important}
+ body .form-control,body select,body option {background-color:#191d25!important;color:#f0f3fa!important;border-color:#394150!important}
+ body .form-control:focus {border-color:#79b4ff!important}
+ body .btn-primary {color:white!important;background-color:#245eac!important;border-color:#3677ce!important}
+ body .btn-gray,body .btn-default {color:#eef2fa!important;background-color:#212630!important;border-color:#394150!important}
+ body .btn-default.active {background-color:#303b50!important}
+ body a,body .navbar-default .navbar-nav>li>a,body .btn-link {color:#86baff}
+ body .game-title a,
+a.tc-item,
+body .user-link-name,
+body .media-user-name a,
+body .tc-desc-text a,
+body .list-inline>.active a,
+body .navbar-nav .dropdown-menu a,
+body .dropdown-menu>li>a,
+body .nav-abc .active a,
+body .popover h5,
+body .order-secrets-box,
+body .order-secrets-box h5,
+body .nav-similar-games__link,
+body .nav-tabs>li.active>a,
+body .nav-pills>li.active>a{color:#edf0f7!important}
+ body .block-info,
+body .block-info p,
+body .checkbox-switch span,
+body .checkbox label,
+body .filter-form__field label,
+body .text-light,
+body .form-group>label,
+body .text-muted,
+body small.help-block,
+body .help-block,
+body .chat-message-list-date,
+body .contact-item .contact-item-message,
+body .tc-date,
+body .tc-title,
+body .promo-game-list-title{color:#aab3c2!important}
+ body .content-with-cd-wide,
+body .chat,
+body .chat-contacts,
+body .chat-detail,
+body .chat-message-list-date .inside,
+body .offer,
+body .payment-card,
+body .navbar-collapse,
+body .thumbnail,
+body .list-group-item,
+body .pagination>li>a,
+body .pagination>li>span,
+body .pager li>a,
+body .form-control-box,
+body .table .table,
+body .order-secrets-box,
+body .nav-tabs>li.active>a,
+body .wrapper-footer,
+body .bg-light-color,
+body .attachments-new{background-color:#101217!important;border-color:#323844!important}
+ body.bg-light-color,body.bg-light-color #header{background-color:#08090b!important}
+ body .contact-item:hover,
+body .contact-item.active,
+body .table-hover>tbody>tr:hover,
+body .list-group-item:hover,
+body .dropdown-menu>li>a:hover,
+body .dropdown-menu>.active>a,
+body .nav>li>a:hover,
+body .nav>li>a:focus,
+body .navbar-default .navbar-nav>.open>a,
+body .nav-similar-games__circle,
+body .panel-footer,
+body .panel-default>.panel-heading,
+body .well,
+body .popover-title,
+body .input-group-addon,
+body .review-item-answer,
+body .chat-promo,
+body .counter-list .counter-item,
+body pre,
+body .breadcrumb,
+body .nav-pills>li>a,
+body .cd .spacer,
+body .table-striped>tbody>tr:nth-child(odd){background-color:#202630!important;color:#edf0f7!important;border-color:#323844!important}
+ body .tc-item,
+body .tc-header,
+body .tc,
+body .nav-tabs,
+body .modal-header,
+body .modal-footer,
+body .chat-header,
+body .contact-item,
+body .table td,
+body .table th,
+body hr,
+body .divider,
+body .panel-heading,
+body .review-item,
+body .page-header{border-color:#323844!important}
+ body .alert-info,
+body .tc-item.info,
+body .tc-item.active,
+body .nav-pills>li.active>a,
+body .nav-similar-games__item-active .nav-similar-games__circle{background-color:#192d48!important;color:#e5f1ff!important}
+ body .alert-success,
+body .tc-item.success{background-color:#183624!important;color:#cbffdc!important}
+ body .alert-danger,
+body .tc-item.danger{background-color:#41212b!important;color:#ffdce3!important}
+ body .alert-warning,
+body .tc-item.warning,
+body .tc-item.transaction-status-waiting{background-color:#382e18!important;color:#ffe8b1!important}
+ body .form-control::placeholder{color:#acb6c4}
+ body .close{color:#fff;text-shadow:none}
+ body .chat-message-list-date:before{background:#323844}
+
+body .navbar-brand img.logo-color{background:#edf1f8;border-radius:4px;box-shadow:0 0 0 4px #edf1f8}
+body .tc.table-hover .tc-item:hover{background-color:#202630!important}
